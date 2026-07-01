@@ -1,0 +1,11 @@
+/rate-limiter
+*.exe
+*.test
+*.out
+
+.env
+
+vendor/
+
+.idea/
+.vscode/
